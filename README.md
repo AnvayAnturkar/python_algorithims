@@ -1,2 +1,2 @@
 # python_algorithims
-repo for storing algorithims
+This is a repo for storing my algorithims
